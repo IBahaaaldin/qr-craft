@@ -1,5 +1,9 @@
 # Simple QR Generator
 
+**[Try it](https://ibahaaaldin.github.io/qr-craft/)**
+
+![An orange QR code made from a link](preview.webp)
+
 A fast, clean QR code generator that turns any file (.docx, .pdf, .xlsx, images, notes) or web link into an instant QR code.
 
 ## Features
